@@ -4879,6 +4879,56 @@ const newsData = {
 ],
     city: [
     {
+        "id": "city_5551",
+        "category": "БСО",
+        "title": "В Пинске состоялось торжественное закрытие третьего трудового сем...",
+        "text": "В Пинске состоялось торжественное закрытие третьего трудового семестра-2026 Наградами отмечены лучшие работодатели, штабы трудовых дел, студ...",
+        "full_text": "В Пинске состоялось торжественное закрытие третьего трудового семестра-2026\n\nНаградами отмечены лучшие работодатели, штабы трудовых дел, студенческие отряды, их командиры и комиссары.\n\n@pinsk_newsPV\n\nЮтуб\n\nВК\n\nИНСТАГРАМ\n\nОК\n\nФЕЙСБУК\n\nТИК ТОК\n\nСайт\n\nМАХ\n\nПрислать новость",
+        "full_text_html": "<p><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>В Пинске состоялось торжественное закрытие третьего трудового семестра-2026</b></p>\n<p>Наградами отмечены лучшие работодатели, штабы трудовых дел, студенческие отряды, их командиры и комиссары.</p>\n<p><a href=\"https://t.me/pinsk_newsPV\" rel=\"noopener noreferrer\" target=\"_blank\">@pinsk_newsPV</a><br/><a href=\"https://youtube.com/channel/UC9A8yjl0khIrnl0RUFGM6Bw?feature=shared\" rel=\"noopener noreferrer\" target=\"_blank\">Ютуб</a> <a href=\"https://ok.ru/profile/576335225561?utm_campaign=ios_share&amp;amp;utm_content=profile\" rel=\"noopener noreferrer\" target=\"_blank\">ВК</a> <a href=\"https://www.instagram.com/pinskivesnik?igsh=MXhoMDlxZ3MyeXI1Zg%3D%3D&amp;amp;utm_source=qr\" rel=\"noopener noreferrer\" target=\"_blank\">ИНСТАГРАМ</a> <a href=\"https://ok.ru/profile/576335225561\" rel=\"noopener noreferrer\" target=\"_blank\">ОК</a> <a href=\"https://www.facebook.com/share/1AnRDDFQLN/?mibextid=wwXIfr\" rel=\"noopener noreferrer\" target=\"_blank\">ФЕЙСБУК</a> <a href=\"https://www.tiktok.com/@pinskivestnik?_r=1&amp;amp;_t=ZM-91f8pOwWYx6\" rel=\"noopener noreferrer\" target=\"_blank\">ТИК ТОК </a><a href=\"https://p-v.by/?ysclid=mn21w81zlk684771020\" rel=\"noopener noreferrer\" target=\"_blank\">Сайт</a> <a href=\"https://max.ru/join/HKuliTUBPWlNt8wfn1kCqOKMLtiB3WGMoyK7MF2N0Bg\" rel=\"noopener noreferrer\" target=\"_blank\">МАХ</a><br/><a href=\"https://t.me/PinskNews_bot\" rel=\"noopener noreferrer\" target=\"_blank\">Прислать новость</a></div></p>",
+        "image": "assets/img/news/city_5551.webp",
+        "images": [
+            "assets/img/news/city_5551.webp",
+            "assets/img/news/city_5551_1.webp",
+            "assets/img/news/city_5551_2.webp",
+            "assets/img/news/city_5551_3.webp",
+            "assets/img/news/city_5551_4.webp",
+            "assets/img/news/city_5551_5.webp",
+            "assets/img/news/city_5551_6.webp",
+            "assets/img/news/city_5551_7.webp",
+            "assets/img/news/city_5551_8.webp",
+            "assets/img/news/city_5551_9.webp"
+        ],
+        "link": "https://t.me/pinskgk/5551",
+        "date": "16.12.2026",
+        "tag": "ГК ОО БРСМ",
+        "tagColor": "#D91D24"
+    },
+    {
+        "id": "city_5541",
+        "category": "Молодежь",
+        "title": "В Пинске состоялось торжественное закрытие третьего трудового сем...",
+        "text": "В Пинске состоялось торжественное закрытие третьего трудового семестра-2026 Мероприятие прошло в аграрном технологическом колледже. Почетным...",
+        "full_text": "В Пинске состоялось торжественное закрытие третьего трудового семестра-2026\n\nМероприятие прошло в аграрном технологическом колледже.\n\nПочетными гостями встречи стали заместитель председателя горисполкома\n\nНиколай Новак\n\n, начальник отдела идеологической работы и по делам молодёжи горисполкома\n\nКирилл Юрченко\n\n, проректор по идеологической и воспитательной работе ПолесГУ\n\nОльга Хмель\n\n, первый секретарь ГК ОО \"БРСМ\"\n\nОльга Ильковец.\n\n@pinsk_newsPV\n\nЮтуб\n\nВК\n\nИНСТАГРАМ\n\nОК\n\nФЕЙСБУК\n\nТИК ТОК\n\nСайт\n\nМАХ\n\nПрислать новость",
+        "full_text_html": "<p><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>В Пинске состоялось торжественное закрытие третьего трудового семестра-2026</b></p>\n<p>Мероприятие прошло в аграрном технологическом колледже.</p>\n<p>Почетными гостями встречи стали заместитель председателя горисполкома <b>Николай Новак</b>, начальник отдела идеологической работы и по делам молодёжи горисполкома <b>Кирилл Юрченко</b>, проректор по идеологической и воспитательной работе ПолесГУ <b>Ольга Хмель</b>, первый секретарь ГК ОО \"БРСМ\" <b>Ольга Ильковец.</b></p>\n<p><a href=\"https://t.me/pinsk_newsPV\" rel=\"noopener noreferrer\" target=\"_blank\">@pinsk_newsPV</a><br/><a href=\"https://youtube.com/channel/UC9A8yjl0khIrnl0RUFGM6Bw?feature=shared\" rel=\"noopener noreferrer\" target=\"_blank\">Ютуб</a> <a href=\"https://ok.ru/profile/576335225561?utm_campaign=ios_share&amp;amp;utm_content=profile\" rel=\"noopener noreferrer\" target=\"_blank\">ВК</a> <a href=\"https://www.instagram.com/pinskivesnik?igsh=MXhoMDlxZ3MyeXI1Zg%3D%3D&amp;amp;utm_source=qr\" rel=\"noopener noreferrer\" target=\"_blank\">ИНСТАГРАМ</a> <a href=\"https://ok.ru/profile/576335225561\" rel=\"noopener noreferrer\" target=\"_blank\">ОК</a> <a href=\"https://www.facebook.com/share/1AnRDDFQLN/?mibextid=wwXIfr\" rel=\"noopener noreferrer\" target=\"_blank\">ФЕЙСБУК</a> <a href=\"https://www.tiktok.com/@pinskivestnik?_r=1&amp;amp;_t=ZM-91f8pOwWYx6\" rel=\"noopener noreferrer\" target=\"_blank\">ТИК ТОК </a><a href=\"https://p-v.by/?ysclid=mn21w81zlk684771020\" rel=\"noopener noreferrer\" target=\"_blank\">Сайт</a> <a href=\"https://max.ru/join/HKuliTUBPWlNt8wfn1kCqOKMLtiB3WGMoyK7MF2N0Bg\" rel=\"noopener noreferrer\" target=\"_blank\">МАХ</a><br/><a href=\"https://t.me/PinskNews_bot\" rel=\"noopener noreferrer\" target=\"_blank\">Прислать новость</a></div></p>",
+        "image": "assets/img/news/city_5541.webp",
+        "images": [
+            "assets/img/news/city_5541.webp",
+            "assets/img/news/city_5541_1.webp",
+            "assets/img/news/city_5541_2.webp",
+            "assets/img/news/city_5541_3.webp",
+            "assets/img/news/city_5541_4.webp",
+            "assets/img/news/city_5541_5.webp",
+            "assets/img/news/city_5541_6.webp",
+            "assets/img/news/city_5541_7.webp",
+            "assets/img/news/city_5541_8.webp",
+            "assets/img/news/city_5541_9.webp"
+        ],
+        "link": "https://t.me/pinskgk/5541",
+        "date": "16.12.2026",
+        "tag": "ГК ОО БРСМ",
+        "tagColor": "#D91D24"
+    },
+    {
         "id": "city_5531",
         "category": "Молодежь",
         "title": "Артём Сарапин избран первым секретарем областной организации БРСМ...",
