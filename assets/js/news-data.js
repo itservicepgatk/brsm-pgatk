@@ -4879,6 +4879,24 @@ const newsData = {
 ],
     city: [
     {
+        "id": "city_5580",
+        "category": "Молодежь",
+        "title": "⚪️ Кадровые решения в Республиканском доме молодежи Состоялось за...",
+        "text": "⚪️ Кадровые решения в Республиканском доме молодежи Состоялось заседание Секретариата Центрального комитета ОО «БРСМ», в ходе которого были ...",
+        "full_text": "⚪️\n\nКадровые решения в Республиканском доме молодежи\n\nСостоялось\n\nзаседание\n\nСекретариата Центрального комитета ОО «БРСМ», в ходе которого были рассмотрены кадровые вопросы.\n\n➡️\n\nСогласована кандидатура Анастасии Анатольевны Хомич\n\nдля избрания на должность первого секретаря Пружанского районного комитета ОО «БРСМ».\n\n🌟\n\n🌟\n\n🌟",
+        "full_text_html": "<p><b><img alt=\"⚪️\" class=\"tg-custom-emoji\" loading=\"lazy\" src=\"assets/img/news/emoji_5262977195655084793.webp\"/></b><b> Кадровые решения в Республиканском доме молодежи</b></p>\n<blockquote class=\"tg-blockquote\" expandable=\"\">Состоялось <a href=\"https://t.me/brsm_official/37434\" rel=\"noopener noreferrer\" target=\"_blank\">заседание</a> Секретариата Центрального комитета ОО «БРСМ», в ходе которого были рассмотрены кадровые вопросы.</blockquote>\n<p><img alt=\"➡️\" class=\"tg-custom-emoji\" loading=\"lazy\" src=\"assets/img/news/emoji_5260450573768990626.webp\"/> <i><b>Согласована кандидатура Анастасии Анатольевны Хомич</b> для избрания на должность первого секретаря Пружанского районного комитета ОО «БРСМ».</i></p>\n<p><img alt=\"🌟\" class=\"tg-custom-emoji\" loading=\"lazy\" src=\"assets/img/news/emoji_5267130901476716531.webp\"/><img alt=\"🌟\" class=\"tg-custom-emoji\" loading=\"lazy\" src=\"assets/img/news/emoji_5267000699543140033.webp\"/><img alt=\"🌟\" class=\"tg-custom-emoji\" loading=\"lazy\" src=\"assets/img/news/emoji_5267358710837066672.webp\"/></p>",
+        "image": "assets/img/news/city_5580.webp",
+        "images": [
+            "assets/img/news/city_5580.webp",
+            "assets/img/news/city_5580_1.webp",
+            "assets/img/news/city_5580_2.webp"
+        ],
+        "link": "https://t.me/pinskgk/5580",
+        "date": "18.12.2026",
+        "tag": "ГК ОО БРСМ",
+        "tagColor": "#D91D24"
+    },
+    {
         "id": "city_5573",
         "category": "100 идей",
         "title": "💡 100 идей для Беларуси: молодёжь предлагает, будущее создаётся! ...",
