@@ -4904,6 +4904,7 @@ const newsData = {
         "image": "assets/img/news/city_5675.webp",
         "images": [
             "assets/img/news/city_5675.webp",
+            "assets/img/news/city_5675_1.webp",
             "assets/img/news/city_5675_2.webp",
             "assets/img/news/city_5675_3.webp"
         ],
